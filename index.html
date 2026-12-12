@@ -1,0 +1,1040 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>PREDACON | Team 323</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --orange: #F96D00;
+    --white: #F2F2F2;
+    --grey: #393E46;
+    --black: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+::selection {
+    background: var(--orange);
+    color: black;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,.78);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #ffffff15;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Barlow Condensed';
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.menu-button {
+    display: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 130px 9% 80px;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, #000 5%, #000c 48%, #0005),
+        linear-gradient(0deg, #000 0%, transparent 45%),
+        url('images/robot-1.jpg') center/cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 55%, #f96d0012);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    animation: slideUp 1s ease both;
+}
+
+.eyebrow {
+    color: var(--orange);
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed';
+    font-size: clamp(85px, 15vw, 190px);
+    font-weight: 900;
+    line-height: .78;
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-subtitle {
+    margin-top: 30px;
+    color: #aaa;
+    font-size: 15px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 38px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--orange);
+    color: black;
+}
+
+.btn-primary:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.btn-outline {
+    border: 1px solid #ffffff55;
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--orange);
+    color: var(--orange);
+}
+
+.hero-number {
+    position: absolute;
+    right: 8%;
+    bottom: 10%;
+    font-family: 'Barlow Condensed';
+    font-size: 120px;
+    font-weight: 900;
+    color: #ffffff12;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 110px 9%;
+}
+
+.section-label {
+    color: var(--orange);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: 'Barlow Condensed';
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: .95;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: var(--orange);
+}
+
+.section-description {
+    color: #999;
+    max-width: 650px;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.robot-copy {
+    max-width: 760px;
+    margin-top: 35px;
+}
+
+.robot-copy p {
+    color: #999;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.robot-tagline {
+    font-family: 'Barlow Condensed';
+    font-size: clamp(24px, 3.5vw, 38px);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.robot-tagline span {
+    color: var(--orange);
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+    background: #080808;
+}
+
+.about-image {
+    min-height: 480px;
+    background: url('images/robot-2.jpg') center/cover;
+    position: relative;
+}
+
+.about-image::after {
+    content: "323";
+    position: absolute;
+    bottom: -35px;
+    right: -20px;
+    font-family: 'Barlow Condensed';
+    font-size: 100px;
+    font-weight: 900;
+    color: var(--orange);
+}
+
+.about-text p {
+    color: #999;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.highlight {
+    color: var(--orange);
+    font-weight: 700;
+}
+
+/* STATS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--orange);
+    color: black;
+    padding: 55px 9%;
+    gap: 25px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat h2 {
+    font-family: 'Barlow Condensed';
+    font-size: 65px;
+    font-weight: 900;
+}
+
+.stat p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+/* TEAM */
+
+.team {
+    background: #050505;
+}
+
+.team-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.member {
+    position: relative;
+    height: 420px;
+    overflow: hidden;
+    background: #171717;
+    cursor: pointer;
+}
+
+.member img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: .6s;
+}
+
+.member:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.07);
+}
+
+.member-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 35px 22px 22px;
+    background: linear-gradient(transparent, #000 85%);
+}
+
+.member-info h3 {
+    font-family: 'Barlow Condensed';
+    font-size: 35px;
+    text-transform: uppercase;
+}
+
+.member-info p {
+    color: var(--orange);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.member-info small {
+    display: block;
+    color: #aaa;
+    margin-top: 12px;
+    font-size: 11px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievements {
+    background: #0b0b0b;
+}
+
+.achievement-list {
+    margin-top: 50px;
+    border-top: 1px solid #ffffff25;
+}
+
+.achievement {
+    display: grid;
+    grid-template-columns: 100px 1fr 40px;
+    align-items: center;
+    padding: 30px 5px;
+    border-bottom: 1px solid #ffffff25;
+    transition: .3s;
+    color: inherit;
+    text-decoration: none;
+}
+
+.achievement:hover {
+    padding-left: 18px;
+    background: #ffffff05;
+}
+
+.achievement .year {
+    color: var(--orange);
+    font-family: 'Barlow Condensed';
+    font-size: 25px;
+}
+
+.achievement h3 {
+    font-family: 'Barlow Condensed';
+    font-size: 29px;
+    text-transform: uppercase;
+}
+
+.achievement p {
+    color: #888;
+    font-size: 12px;
+    margin-top: 7px;
+    line-height: 1.6;
+}
+
+.achievement .arrow {
+    color: var(--orange);
+    font-size: 25px;
+}
+
+/* ROBOT */
+
+.robot {
+    background: #000;
+}
+
+.robot-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 260px 260px;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.robot-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    filter: saturate(.65);
+    transition: .4s;
+}
+
+.robot-gallery img:hover {
+    filter: saturate(1);
+    transform: scale(.99);
+}
+
+/* COMMUNITY */
+
+.community {
+    background: #000;
+}
+
+.community-copy {
+    max-width: 760px;
+    margin-top: 35px;
+}
+
+.community-copy p {
+    color: #999;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.community-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 210px;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.community-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(.7);
+    transition: .4s;
+}
+
+.community-gallery img:hover {
+    filter: saturate(1);
+    transform: scale(.99);
+}
+
+.community-gallery img:nth-child(1) {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.community-gallery img:nth-child(6),
+.community-gallery img:nth-child(7) {
+    grid-column: span 2;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 75px 9% 30px;
+    background: #080808;
+    border-top: 1px solid #ffffff20;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-title {
+    font-family: 'Barlow Condensed';
+    font-size: clamp(55px, 9vw, 110px);
+    line-height: .85;
+    font-weight: 900;
+}
+
+.footer-title span {
+    color: var(--orange);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 70px;
+    padding-top: 20px;
+    border-top: 1px solid #ffffff20;
+    color: #666;
+    font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: 1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #080808;
+        padding: 30px;
+        flex-direction: column;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        min-height: 350px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-heading {
+        display: block;
+    }
+}
+
+@media(max-width: 520px) {
+    section {
+        padding: 80px 7%;
+    }
+
+    .hero {
+        padding-left: 7%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 100px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member {
+        height: 450px;
+    }
+
+    .robot-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: 220px 220px 220px 220px;
+    }
+
+    .community-gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 220px;
+    }
+
+    .community-gallery img:nth-child(n) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .achievement {
+        grid-template-columns: 60px 1fr 20px;
+    }
+
+    .achievement h3 {
+        font-size: 23px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+</style>
+
+<nav>
+    <div class="logo">
+        <img src="images/logo.png" alt="Predacon Logo">
+        <span class="highlight">PREDACON</span><span>.</span>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#team">The Team</a>
+        <a href="#robot">The Robot</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#community">Community</a>
+    </div>
+
+    <div class="menu-button" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">NATIONAL ROBOTICS LEAGUE • TEAM 323</div>
+
+        <h1>PRED<span>A</span><br>CON.</h1>
+
+        <p class="hero-subtitle">
+            ENGINEERED TO CREATE.<br>
+            BUILT TO COMPETE. DRIVEN TO INNOVATE.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">Discover Our Story ↗</a>
+            <a href="#robot" class="btn btn-outline">Explore Our Robot</a>
+        </div>
+    </div>
+
+    <div class="hero-number">0323</div>
+</header>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <div class="about-image reveal"></div>
+
+    <div class="about-text reveal">
+        <div class="section-label">01 / WHO WE ARE</div>
+
+        <h2 class="section-title">
+            MORE THAN<br>
+            JUST A <span>TEAM.</span>
+        </h2>
+
+        <p>
+            We are <span class="highlight">PREDACON</span>, Team 323 —
+            a group of young innovators driven by robotics,
+            engineering, creativity and competition.
+        </p>
+
+        <p>
+            What began as a random group of students gradually
+            transformed into a team with its own identity,
+            ambition and purpose. From our first competition
+            at Roborise to the National Robotics League at
+            IIT Bombay, every challenge has helped us grow.
+        </p>
+
+        <p>
+            We design, build, test and improve. We believe
+            that every failure is an opportunity to learn
+            and every idea has the potential to become
+            something extraordinary.
+        </p>
+    </div>
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+    <div class="stat">
+        <h2>323</h2>
+        <p>TEAM NUMBER</p>
+    </div>
+
+    <div class="stat">
+        <h2>06</h2>
+        <p>TEAM MEMBERS</p>
+    </div>
+
+    <div class="stat">
+        <h2>01</h2>
+        <p>ROBOTICS IDENTITY</p>
+    </div>
+
+    <div class="stat">
+        <h2>∞</h2>
+        <p>IDEAS TO BUILD</p>
+    </div>
+</div>
+
+<!-- TEAM -->
+
+<section class="team" id="team">
+    <div class="team-heading reveal">
+        <div>
+            <div class="section-label">02 / THE PEOPLE BEHIND THE MACHINE</div>
+            <h2 class="section-title">MEET THE <span>TEAM.</span></h2>
+        </div>
+        <p class="section-description">
+            Different skills. Different perspectives.
+            One shared ambition.
+        </p>
+    </div>
+
+    <div class="team-grid">
+
+        <div class="member reveal">
+            <img src="images/arham.jpg" alt="Arham Ansari">
+            <div class="member-info">
+                <h3>Arham Ansari</h3>
+                <p>TEAM LEADER / INNOVATION HEAD</p>
+                <small>Ideas, leadership and strategy.</small>
+            </div>
+        </div>
+
+        <div class="member reveal">
+            <img src="images/aarya.jpg" alt="Aarya Powar">
+            <div class="member-info">
+                <h3>Aarya Powar</h3>
+                <p>CREATIVE HEAD / PIT MANAGER</p>
+                <small>Creativity, inventory and organisation.</small>
+            </div>
+        </div>
+
+        <div class="member reveal">
+            <img src="images/ram.jpg" alt="Ram Khatate">
+            <div class="member-info">
+                <h3>Ram Khatate</h3>
+                <p>DRIVING STRATEGIST</p>
+                <small>Match strategy and alliance coordination.</small>
+            </div>
+        </div>
+
+        <div class="member reveal">
+            <img src="images/faizal.jpg" alt="Faizal Ansari">
+            <div class="member-info">
+                <h3>Faizal Ansari</h3>
+                <p>HUMAN PLAYER / ALL-ROUNDER</p>
+                <small>Game elements and technical support.</small>
+            </div>
+        </div>
+
+        <div class="member reveal">
+            <img src="images/mutaiyab.jpg" alt="Mutaiyab Mansoori">
+            <div class="member-info">
+                <h3>Mutaiyab Mansoori</h3>
+                <p>TECHNICIAN</p>
+                <small>Mechanical assembly and wiring.</small>
+            </div>
+        </div>
+
+        <div class="member reveal">
+            <img src="images/aditya.jpg" alt="Aditya Jogadiya">
+            <div class="member-info">
+                <h3>Aditya Jogadiya</h3>
+                <p>ROBOT DRIVER</p>
+                <small>Robot navigation and controller operation.</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ROBOT -->
+
+<section class="robot" id="robot">
+    <div class="reveal">
+        <div class="section-label">03 / ENGINEERING & DESIGN</div>
+        <h2 class="section-title">BUILT WITH <span>PURPOSE.</span></h2>
+        <p class="section-description">
+            Every component has a purpose. Every design has a reason.
+            Our robot is the result of countless hours of
+            designing, assembling, testing and refining.
+        </p>
+
+        <div class="robot-copy">
+            <p>
+                At <span class="highlight">PREDACON</span>, engineering goes beyond simply
+                assembling robots. From mechanical design and robot assembly to
+                electronics, wiring, programming, and control systems, we bring
+                ideas to life through hands-on experimentation and teamwork. Our
+                experience also extends to CAD designing and 3D printing,
+                allowing us to create, modify, and develop custom components for
+                our machines.
+            </p>
+            <p>
+                We believe in constantly learning, testing, and improving.
+                Whether it's refining our competition robots or developing
+                real-world innovations like <strong style="color:var(--white)">TREE TALK GUARDIAN</strong>, we apply
+                engineering principles to solve problems and explore new
+                possibilities. Every design, every modification, and every
+                experiment brings us one step closer to building something
+                better.
+            </p>
+            <p class="robot-tagline">BUILT WITH PURPOSE. <span>ENGINEERED TO PERFORM.</span></p>
+        </div>
+    </div>
+
+    <div class="robot-gallery reveal">
+        <img src="images/robot-1.jpg" alt="Predacon robot, full side view">
+        <img src="images/robot-2.jpg" alt="Robot gripper mechanism">
+        <img src="images/robot-3.jpg" alt="Robot drivetrain detail">
+        <img src="images/robot-4.jpg" alt="Robot wheel close-up">
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section class="achievements" id="achievements">
+    <div class="reveal">
+        <div class="section-label">04 / OUR JOURNEY</div>
+        <h2 class="section-title">EARNED. NOT <span>GIVEN.</span></h2>
+        <p class="section-description">
+            Every milestone represents hard work, teamwork
+            and the determination to keep improving.
+        </p>
+    </div>
+
+    <div class="achievement-list">
+
+        <a class="achievement reveal" href="achievement.html?id=origin">
+            <div class="year">01</div>
+            <div>
+                <h3>The Making of <span class="highlight">PREDACON</span></h3>
+                <p>From a randomly assembled group to a recognised robotics team.</p>
+            </div>
+            <div class="arrow">↗</div>
+        </a>
+
+        <a class="achievement reveal" href="achievement.html?id=best-team">
+            <div class="year">02</div>
+            <div>
+                <h3>Best Performing Team</h3>
+                <p>Recognised for our performance at the National Robotics League, IIT Bombay.</p>
+            </div>
+            <div class="arrow">↗</div>
+        </a>
+
+        <a class="achievement reveal" href="achievement.html?id=rank-one">
+            <div class="year">03</div>
+            <div>
+                <h3>Rank #1 on the Leaderboard</h3>
+                <p>Two days of competition. Consistent performance. The top position.</p>
+            </div>
+            <div class="arrow">↗</div>
+        </a>
+
+        <a class="achievement reveal" href="achievement.html?id=changemakers">
+            <div class="year">04</div>
+            <div>
+                <h3>The Changemakers Award</h3>
+                <p>Recognised at the NRL Mumbai Regionals for our innovation project, Tree Talk Guardian.</p>
+            </div>
+            <div class="arrow">↗</div>
+        </a>
+
+    </div>
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="community" id="community">
+    <div class="reveal">
+        <div class="section-label">05 / CONTRIBUTION TO THE COMMUNITY</div>
+        <h2 class="section-title">SHARING WHAT WE <span>LEARN.</span></h2>
+
+        <div class="community-copy">
+            <p>
+                Robotics should not stay inside a competition arena. As part of
+                our commitment to the community, <span class="highlight">PREDACON</span>
+                conducted a hands-on workshop at a local school for students of
+                the 5th and 6th grades, introducing young minds to the world of
+                robotics and electronics.
+            </p>
+            <p>
+                We began with the fundamentals of robotics and simple circuits,
+                explaining how current flows, how components connect and how
+                motors, sensors and controllers work together. We then brought
+                our own competition robot into the classroom, showing the
+                students how it moves, how it is driven and how every part was
+                designed, built and tested by our team. The students asked
+                questions, looked closely at the robot and saw how an idea turns
+                into a working machine.
+            </p>
+            <p>
+                If even one student leaves curious enough to build something of
+                their own, the session has done its job.
+            </p>
+        </div>
+    </div>
+
+    <div class="community-gallery reveal">
+        <img src="images/community/community-1.jpg" alt="PREDACON team member presenting to students in the classroom">
+        <img src="images/community/community-2.jpg" alt="Team member explaining robotics with the team standing beside the screen">
+        <img src="images/community/community-3.jpg" alt="Team member addressing a classroom of attentive students">
+        <img src="images/community/community-4.jpg" alt="Team and students together with the robot">
+        <img src="images/community/community-5.jpg" alt="Students watching a robot simulation on the classroom screen">
+        <img src="images/community/community-6.jpg" alt="Team member showing the robot to students">
+        <img src="images/community/community-7.jpg" alt="Students listening as the robot is explained">
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="footer-top">
+        <div>
+            <div class="section-label">TEAM 323 • PREDACON</div>
+            <div class="footer-title">
+                THE FUTURE<br>
+                IS <span>BUILT.</span>
+            </div>
+        </div>
+
+        <a href="#top" class="btn btn-primary">BACK TO TOP ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 <span class="highlight">PREDACON</span>. ALL RIGHTS RESERVED.</p>
+        <p>ENGINEERED TO CREATE. BUILT TO COMPETE.</p>
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body></html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PREDACON | Achievement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#F96D00;--white:#F2F2F2;--grey:#393E46;--black:#000}
+.brand{color:var(--orange);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+::selection{background:var(--orange);color:#000}
+nav{position:fixed;top:0;width:100%;z-index:100;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.82);backdrop-filter:blur(15px);border-bottom:1px solid #ffffff15}
+.logo{display:flex;align-items:center;gap:12px;font-family:'Barlow Condensed';font-size:25px;font-weight:900;letter-spacing:3px;color:var(--white);text-decoration:none}
+.logo img{width:38px;height:38px;object-fit:cover;border-radius:50%}.logo span{color:var(--orange)}
+.nav-back{color:#aaa;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:.3s}.nav-back:hover{color:var(--orange)}
+main{padding:150px 9% 90px;min-height:100vh}
+.eyebrow{color:var(--orange);font-size:11px;letter-spacing:4px;font-weight:800;margin-bottom:20px;text-transform:uppercase}
+h1{font-family:'Barlow Condensed';font-size:clamp(58px,10vw,125px);font-weight:900;line-height:.88;text-transform:uppercase;max-width:1000px}
+h1 span{color:var(--orange)}
+.subtitle{color:#aaa;font-size:14px;letter-spacing:2px;margin-top:25px;text-transform:uppercase}
+.story{max-width:900px;margin-top:55px;border-left:2px solid var(--orange);padding-left:28px}
+.story p{color:#b5b5b5;font-size:15px;line-height:2;margin-bottom:20px}
+.story strong{color:var(--white);font-weight:700}
+.story .closing{font-family:'Barlow Condensed';font-size:clamp(27px,4vw,42px);line-height:1.1;color:var(--white);text-transform:uppercase;margin-top:28px}
+.gallery-heading{margin-top:90px;font-family:'Barlow Condensed';font-size:clamp(38px,6vw,65px);text-transform:uppercase}.gallery-heading span{color:var(--orange)}
+.photo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:28px}
+.photo-gallery img{display:block;width:100%;height:320px;object-fit:cover;background:#111;border:1px solid #ffffff18;transition:transform .4s,opacity .4s}
+.photo-gallery img:hover{transform:scale(1.015)}
+.gallery-empty{display:none;color:#777;font-size:12px;letter-spacing:1px;margin-top:20px}
+.back-link{display:inline-block;margin-top:75px;padding:15px 24px;background:var(--orange);color:#000;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;transition:.3s}.back-link:hover{background:var(--white);transform:translateY(-3px)}
+footer{padding:25px 9%;border-top:1px solid #ffffff20;color:#777;font-size:10px;letter-spacing:1.5px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(25px);animation:appear .8s ease forwards}@keyframes appear{to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){nav{padding:16px 6%}.logo{font-size:21px}.nav-back{font-size:9px}main{padding:125px 7% 70px}.story{padding-left:18px;margin-top:40px}.story p{font-size:14px}.photo-gallery{grid-template-columns:1fr}.photo-gallery img{height:250px}footer{padding:22px 7%;flex-direction:column}}
+</style>
+</head>
+<body>
+<nav>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Predacon Logo"><span class="brand">PREDACON</span><span>.</span></a>
+    <a class="nav-back" href="index.html#achievements">← All Achievements</a>
+</nav>
+<main>
+    <div class="eyebrow reveal" id="eyebrow">TEAM 323 • OUR JOURNEY</div>
+    <h1 class="reveal" id="title">OUR <span>ACHIEVEMENT.</span></h1>
+    <div class="subtitle reveal" id="subtitle"></div>
+    <article class="story reveal" id="story"></article>
+    <h2 class="gallery-heading reveal">MOMENTS THAT <span>MATTER.</span></h2>
+    <div class="photo-gallery" id="gallery"></div>
+    <p class="gallery-empty" id="galleryEmpty">Add your renamed achievement photos to the images/achievements folder to display them here.</p>
+    <a class="back-link" href="index.html#achievements">← Back to Achievements</a>
+</main>
+<footer><span>© 2026 <span class="brand">PREDACON</span>. ALL RIGHTS RESERVED.</span><span>ENGINEERED TO CREATE. BUILT TO COMPETE.</span></footer>
+<script>
+const achievements = {
+  origin: {
+    eyebrow: '01 / THE BEGINNING',
+    title: 'THE MAKING OF <span class="brand">PREDACON.</span>',
+    subtitle: 'From a random group to a recognised robotics team',
+    paragraphs: [
+      `<span class="brand">PREDACON</span> began as a randomly assembled group of students brought together for the Roborise competition. What started as an uncertain beginning gradually evolved into a team of dedicated individuals. As the group changed, our current team leader, who initially joined as an additional member, proved his capabilities and earned his place at the helm.`,
+      `Our first major milestone came at <strong>Roborise, hosted at Dhirubhai Ambani International School</strong>, where we emerged victorious and brought home our first trophy.`,
+      `A few months later, an opportunity to compete at the <strong>National Robotics League at IIT Bombay</strong> brought us together once again. This time, we established our identity as <strong class="brand">PREDACON</strong>, built our robot <strong>PRIME</strong>, and spent months preparing for the challenge.`,
+      `Our hard work paid off as we maintained <strong>Rank #1 on the field</strong> at IIT Bombay. Although we were disqualified in the semifinals, we proudly received the <strong>Best Performing Team Award</strong>.`,
+      `From a random group to a recognised robotics team, every challenge shaped who we are today. Our journey is built on individual talent, collective determination, and an ambition to keep pushing boundaries.`
+    ],
+    closing: 'This is where <span class="brand">PREDACON</span>’s legacy began.',
+    photos: ['origin-1.jpg','origin-2.jpg','origin-3.jpg']
+  },
+  'best-team': {
+    eyebrow: '02 / IIT BOMBAY',
+    title: 'BEST PERFORMING <span>TEAM.</span>',
+    subtitle: 'A recognition of dedication, engineering and teamwork',
+    paragraphs: [
+      `<span class="brand">PREDACON</span>'s journey at IIT Bombay was a testament to months of dedication, engineering, and teamwork. From building PRIME to competing on the national stage, every member contributed to the team's performance.`,
+      `Our efforts earned us the <strong>Best Performing Team Award</strong>, recognising the hard work and collective spirit behind our journey.`
+    ],
+    closing: 'Built together. Recognised together.',
+    photos: ['best-team-1.jpg','best-team-2.jpg','best-team-3.jpg']
+  },
+  'rank-one': {
+    eyebrow: '03 / IIT BOMBAY',
+    title: 'RANK <span>#1.</span>',
+    subtitle: 'At the top of the NRL leaderboard',
+    paragraphs: [
+      `Across the two-day National Robotics League competition, <span class="brand">PREDACON</span> delivered consistent performances, steadily climbing to the top of the leaderboard.`,
+      `We successfully secured and maintained <strong>Rank #1 throughout the event</strong>, demonstrating the effectiveness of our preparation, driving, and match strategies.`
+    ],
+    closing: 'Two days. Countless efforts. One team at the top.',
+    photos: ['rank-one-1.jpg','rank-one-2.jpg','rank-one-3.jpg']
+  },
+  changemakers: {
+    eyebrow: '04 / NRL MUMBAI REGIONALS',
+    title: 'THE <span>CHANGEMAKERS</span> AWARD.',
+    subtitle: 'An innovation that made an impact',
+    paragraphs: [
+      `At the NRL Regionals, <span class="brand">PREDACON</span> stepped beyond the competition field to showcase an innovation project — <strong>TREE TALK GUARDIAN</strong>.`,
+      `Designed to monitor tree health and detect potential tree falls, the project integrates temperature sensors, gyroscope-based movement detection, GPS positioning, and LoRa communication to provide alerts about a tree's condition and location.`,
+      `During the event, a judge approached our exhibition table and began questioning us about the project's purpose, functionality, and technical implementation. He even asked us to explain the code behind the system. Although we answered his questions and explained our work, we walked away feeling that our presentation hadn't gone as well as we had hoped.`,
+      `However, the biggest surprise was yet to come.`,
+      `When the announcement for the <strong>Changemakers Award</strong> was made, we were astonished to hear <span class="brand">PREDACON</span>'s name being called. All our doubts and uncertainty turned into excitement as we received the award for our innovation project.`,
+      `The achievement came with something even bigger — <strong>a ticket to the NRL Nationals!</strong>`,
+      `What we thought was an unsuccessful presentation turned into one of the most memorable moments in our journey, reminding us that innovation deserves to be showcased, even when we doubt ourselves.`
+    ],
+    closing: 'One project. One unexpected victory. One step closer to the Nationals.',
+    photos: ['changemakers-1.jpg','changemakers-2.jpg','changemakers-3.jpg']
+  }
+};
+
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id');
+const data = achievements[id] || achievements.origin;
+document.title = 'PREDACON | ' + data.subtitle;
+document.getElementById('eyebrow').textContent = data.eyebrow;
+document.getElementById('title').innerHTML = data.title;
+document.getElementById('subtitle').textContent = data.subtitle;
+const story = document.getElementById('story');
+data.paragraphs.forEach(paragraph => {
+  const p = document.createElement('p');
+  p.innerHTML = paragraph;
+  story.appendChild(p);
+});
+const closing = document.createElement('p');
+closing.className = 'closing';
+closing.innerHTML = data.closing;
+story.appendChild(closing);
+const gallery = document.getElementById('gallery');
+data.photos.forEach(file => {
+  const img = document.createElement('img');
+  img.src = 'images/achievements/' + file;
+  img.alt = data.subtitle + ' photo';
+  img.loading = 'lazy';
+  img.onerror = () => img.remove();
+  gallery.appendChild(img);
+});
+setTimeout(() => {
+  if (!gallery.querySelector('img')) document.getElementById('galleryEmpty').style.display = 'block';
+}, 500);
+</script>
+</body>
+</html>
